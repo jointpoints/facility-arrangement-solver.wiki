@@ -30,4 +30,4 @@ An instance of the problem is, then, defined by three components:
     * its input capacity (positive integer),
     * its output capacity (positive integer),
     * its area (non-negative integer).
-3. **Total flows** between each pair of subjects (positive integers).
+3. **Total flows** between each pair of subject groups (positive integers).
