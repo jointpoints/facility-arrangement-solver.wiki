@@ -1,0 +1,1 @@
+* [Home](https://github.com/jointpoints/facility-arrangement-solver/wiki)
